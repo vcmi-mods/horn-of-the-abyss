@@ -61,6 +61,16 @@
 				"onboardAssaultAllowed" : false,
 				"onboardVisitAllowed" : false,
 				"actualAnimation" : "airship/AAir00.def",
+				"sounds" : {
+					"move" : [ "horse08" ]
+				},
+				"movementAnimation" : {
+					"low" : [ 46, 52 ],
+					"ascending" : [ 0, 11 ],
+					"high" : [ 10, 35 ],
+					"descending" : [ 35, 46 ],
+					"verticalOffset" : 64
+				},
 				"previewAnimation" : "airship/AAirPreview.json",
 				"flagAnimations" : [
 					"airship/AAirF00L.def",
