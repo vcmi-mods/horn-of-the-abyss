@@ -60,6 +60,10 @@
 				//"rmg" : {
 				//},
 				"layer" : "aviate",
+				"cost" : {
+					"wood" : 20,
+					"gold" : 5000
+				},
 				"onboardAssaultAllowed" : true,
 				"onboardVisitAllowed" : true,
 				"actualAnimation" : "airship/AAir00.def",
