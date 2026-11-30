@@ -20,6 +20,10 @@
 		"types" : {
 			"airshipYard" : {
 				"boat" : "airship",
+				"dialogTitle" : "Build A New Airship",
+				"buildButtonTooltip" : "Build airship",
+				"cancelButtonTooltip" : "Don't build airship",
+				"kingdomOverviewImage" : "airship/flagfac9.def",
 				"templates" : {
 					"default" : {
 						"animation" : "airship/AVGairy0.def",
@@ -57,6 +61,7 @@
 				"onboardAssaultAllowed" : false,
 				"onboardVisitAllowed" : false,
 				"actualAnimation" : "airship/AAir00.def",
+				"previewAnimation" : "airship/AAirPreview.json",
 				"flagAnimations" : [
 					"airship/AAirF00L.def",
 					"airship/AAirF00G.def",
@@ -70,7 +75,6 @@
 				"templates" : {
 					"boatAirship" : {
 						"animation" : "airship/AVXAir00.def",
-						//"animation" : "airship/AAir00.def",
 						"mask" : [
 							"VVV",
 							"VAV"
