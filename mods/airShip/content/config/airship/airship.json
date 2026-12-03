@@ -20,9 +20,6 @@
 		"types" : {
 			"airshipYard" : {
 				"boat" : "airship",
-				"dialogTitle" : "Build A New Airship",
-				"buildButtonTooltip" : "Build airship",
-				"cancelButtonTooltip" : "Don't build airship",
 				"kingdomOverviewImage" : "airship/flagfac9.def",
 				"templates" : {
 					"default" : {
@@ -48,6 +45,9 @@
 			"airship" : {
 				"name" : "Airship",
 				"special" : true,
+				"dialogTitle" : "Build A New Airship",
+				"buildButtonTooltip" : "Build airship",
+				"cancelButtonTooltip" : "Don't build airship",
 				//"rmg" : {
 				//  "value" : 0,
 				//  "rarity" : 0,
@@ -61,6 +61,8 @@
 				"onboardAssaultAllowed" : false,
 				"onboardVisitAllowed" : false,
 				"actualAnimation" : "airship/AAir00.def",
+				// Use dynamic underlaying terrain background
+				"previewBackground" : "",
 				"sounds" : {
 					"move" : [ "horse08" ]
 				},
