@@ -1,6 +1,6 @@
 {
 	"automatonDetonation" : {
-		"implements" : "combatEvent",
+		"implements" : "battleEvent",
 		"script" : "combat/automatonDetonation.lua",
 		"patches" : [],
 		"schema" : {

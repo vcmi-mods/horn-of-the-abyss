@@ -1,6 +1,6 @@
 {
 	"runes" : {
-		"implements" : "combatEvent",
+		"implements" : "battleEvent",
 		"script" : "combat/runes.lua",
 		"patches" : [],
 		"schema" : {

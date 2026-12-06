@@ -867,7 +867,7 @@
 			},
 			{
 				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "deathStare",
 					"stacking" : "accurateShotFullRange",
 					"description" : "Accurate Shot without range penalty, %",
@@ -891,7 +891,7 @@
 			},
 			{
 				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "deathStare",
 					"stacking" : "accurateShotHalfRange",
 					"description" : "Accurate Shot with range penalty, %",

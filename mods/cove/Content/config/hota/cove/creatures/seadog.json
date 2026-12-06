@@ -36,7 +36,7 @@
 				"type" : "BLOCKS_RETALIATION"
 			},
 			"accurateShotFullRange" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "deathStare",
 				"val" : 3,
 				"stacking" : "accurateShotFullRange",
@@ -46,7 +46,7 @@
 				}
 			},
 			"accurateShotHalfRange" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "deathStare",
 				"val" : 2,
 				"stacking" : "accurateShotHalfRange",
