@@ -64,13 +64,27 @@
 				// Use dynamic underlaying terrain background
 				"previewBackground" : "",
 				"sounds" : {
-					"move" : [ "horse08" ]
+					"move" : [
+						"horse08"
+					]
 				},
 				"movementAnimation" : {
-					"low" : [ 46, 52 ],
-					"ascending" : [ 0, 11 ],
-					"high" : [ 10, 35 ],
-					"descending" : [ 35, 46 ],
+					"low" : [
+						46,
+						52
+					],
+					"ascending" : [
+						0,
+						11
+					],
+					"high" : [
+						10,
+						35
+					],
+					"descending" : [
+						35,
+						46
+					],
 					"verticalOffset" : 64
 				},
 				"previewAnimation" : "airship/AAirPreview.json",
