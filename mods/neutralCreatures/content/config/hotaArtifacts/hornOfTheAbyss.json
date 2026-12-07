@@ -14,7 +14,7 @@
 		},
 		"bonuses" : {
 			"hornEffect" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "hornEffect",
 				"addInfo" : {
 					"raisedCreature" : "fangarm",
@@ -44,7 +44,7 @@
 				"limiters" : [
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType" : "COMBAT_EVENT_TRIGGER",
+						"bonusType" : "BATTLE_EVENT_TRIGGER",
 						"bonusSubtype" : "rebirth"
 					}
 				]

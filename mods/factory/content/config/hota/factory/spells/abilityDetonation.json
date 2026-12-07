@@ -39,7 +39,7 @@
 						"battleLogPlural" : "%s activate detonation at death mode!",
 						"bonus" : {
 							"addEventScript" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "automatonDetonation",
 								"duration" : "ONE_BATTLE"
 							},

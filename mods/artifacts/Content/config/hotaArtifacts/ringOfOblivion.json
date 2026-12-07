@@ -24,7 +24,7 @@
 				"limiters" : [
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType" : "COMBAT_EVENT_TRIGGER",
+						"bonusType" : "BATTLE_EVENT_TRIGGER",
 						"bonusSubtype" : "rebirth"
 					}
 				]

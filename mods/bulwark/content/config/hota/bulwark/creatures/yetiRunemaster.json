@@ -27,7 +27,7 @@
 		},
 		"abilities" : {
 			"yetiCure" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"addInfo" : {
 					"spell" : "yetiCure"
@@ -36,7 +36,7 @@
 				"description" : "{Self-dispelling}\nRecovers from negative effects in one round of combat."
 			},
 			"runeMaster" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "runes",
 				"addInfo" : {
 					"isYeti" : true
