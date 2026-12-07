@@ -1,3 +1,4 @@
 {
-	"creatures.hota.cannon.cannon.bonus.warMachine": "{Krigsmaskin}\nEtt avståndsvapen som skjuter projektiler mot fiendens trupper."
+	"creatures.hota.cannon.cannon.bonus.warMachine": "{Krigsmaskin}\nEtt avståndsvapen som skjuter projektiler mot fiendens trupper.",
+	"creatures.hota.cannon.cannon.bonus.noRetaliation": "{Kan inte vedergälla}\nKrigsmaskinen kan inte vedergälla mot attacker."
 }

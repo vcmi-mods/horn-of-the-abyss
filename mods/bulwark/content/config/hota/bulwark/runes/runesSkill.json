@@ -24,7 +24,7 @@
 					"hidden" : true
 				},
 				"runesEffect" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "runes",
 					"addInfo" : {
 						"isYeti" : false

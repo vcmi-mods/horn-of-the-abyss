@@ -1,5 +1,5 @@
 {
-	"skill.core.learning.description.advanced": "{Avancerad Lärande}\n\nÖkar hjältens intjänade erfarenhetspoäng med 40%.",
-	"skill.core.learning.description.basic": "{Basal Lärande}\n\nÖkar hjältens intjänade erfarenhetspoäng med 20%.",
-	"skill.core.learning.description.expert": "{Mästerlig Lärande}\n\nÖkar hjältens intjänade erfarenhetspoäng med 60%."
+	"skill.core.learning.description.advanced": "{Avancerad Lärande}\n\nÖkar hjältens intjänade erfarenhetspoäng med 40% och ger dem en ytterligare nivå när de förbättrar sin färdighet.",
+	"skill.core.learning.description.basic": "{Basal Lärande}\n\nÖkar hjältens intjänade erfarenhetspoäng med 20% och ger dem en ytterligare nivå när de lär sig färdigheten.",
+	"skill.core.learning.description.expert": "{Mästerlig Lärande}\n\nÖkar hjältens intjänade erfarenhetspoäng med 60% och ger dem en ytterligare nivå när de förbättrar färdigheten."
 }

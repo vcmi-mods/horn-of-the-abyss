@@ -1,5 +1,5 @@
 {
-	"skill.core.eagleEye.description.advanced": "{Avancerad Skarpsynthet}\n\nGer hjälten 50% chans att lära sig trollformler upp till nivå 3 som kastas av fiendehjältar under strid.",
-	"skill.core.eagleEye.description.basic": "{Basal Skarpsynthet}\n\nGer hjälten 40% chans att lära sig trollformler av nivå 1 och 2 som kastas av fiendehjältar under strid.",
-	"skill.core.eagleEye.description.expert": "{Mästerlig Skarpsynthet}\n\nGer hjälten 60% chans att lära sig trollformler upp till nivå 4 som kastas av fiendehjältar under strid."
+	"skill.core.eagleEye.description.advanced": "{Avancerad Skarpsynthet}\n\nAvancerad Skarpsynthet ger hjälten 40% chans att lära sig alla trollformler på nivå 1–4 från fiendehjälten i början av striden och 100% chans att lära sig dem efteråt, om trollformlerna används av en fiende under striden.",
+	"skill.core.eagleEye.description.basic": "{Basal Skarpsynthet}\n\nBasal Skarpsynthet ger hjälten 30% chans att lära sig alla trollformler på nivå 1–3 från fiendehjälten i början av striden och 100% chans att lära sig dem efteråt, om trollformlerna används av en fiende under striden.",
+	"skill.core.eagleEye.description.expert": "{Mästerlig Skarpsynthet}\n\nMästerlig Skarpsynthet ger hjälten 50% chans att lära sig alla trollformler på nivå 1–5 från fiendehjälten i början av striden och 100% chans att lära sig dem efteråt, om trollformlerna används av en fiende under striden."
 }

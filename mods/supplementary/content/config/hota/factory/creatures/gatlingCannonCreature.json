@@ -73,7 +73,7 @@
 				"type" : "SHOOTER"
 			},
 			"heroAttackDamage" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "ballistaDamage",
 				"val" : 1
 			},
@@ -107,7 +107,7 @@
 				"description" : "{Rapid Fire}\nEach attack grants +1 extra attack for subsequent turns. Limit of 5 attacks."
 			},
 			"rapidFireScript" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "gatlingShots"
 			}
 		},

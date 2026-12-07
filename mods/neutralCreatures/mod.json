@@ -38,7 +38,7 @@
 	],
 	"scripts" : {
 		"hornEffect" : {
-			"implements" : "combatEvent",
+			"implements" : "battleEvent",
 			"script" : "combat/hornEffect",
 			"patches" : [],
 			"priority" : 0,
