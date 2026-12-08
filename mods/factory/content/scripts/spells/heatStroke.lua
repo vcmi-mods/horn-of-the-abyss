@@ -96,14 +96,8 @@ local function rollForLuck(server, luckDice)
 	return server:rngInt(1, 24) <= luckDice
 end
 
---- Returns the factor for the Attack-Defense difference between caster's `attack` and the `target`
-local function getDamageFactor(attack, target)
-	local add = attack - target:getDefense(false)
-	return (add > 0) and math.min(1 + add * 0.05, 4.0) or math.max(1 + add * 0.025, 0.3)
-end
-
 --- Applies the damage cap, should `target` request one
-local function applyDamageCap(rawDamage, target)
+local function reapplyDamageCap(rawDamage, target)
 	local cap = target:getBonusesValue({ type = "DAMAGE_RECEIVED_CAP" })
 	local damage = rawDamage
 
@@ -181,15 +175,13 @@ end
 function Script:getHealthChange(mechanics, spellTarget)
     local result = { hpDelta = 0, unitsDelta = 0 }
 	local caster = mechanics:getUnitCaster()
-	local baseDamage = ((caster:getMinDamage(false) + caster:getMaxDamage(false)) / 2) * caster:getCount()
-	local attack = caster:getAttack(false)
+	local battle = mechanics:getBattle()
 
 	for _, dest in ipairs(spellTarget) do
 		local unit = dest.unit
 		if unit then
-			local damage = math.floor(baseDamage * getDamageFactor(attack, unit))
-			damage = applyDamageCap(damage, unit)
-
+			local damageEstimation = battle:estimateAttack(caster, unit, nil, false, false)
+			local damage = math.floor((damageEstimation.attack.damage.min + damageEstimation.attack.damage.max) / 2)
 			local copy = unit:copy()
 			local hpBefore    = copy:getAvailableHealth()
 			local countBefore = copy:getCount()
@@ -219,10 +211,6 @@ end
 function Script:apply(mechanics, server, target)
 	local battle = mechanics:getBattle()
 	local caster = mechanics:getUnitCaster()
-	local count = caster:getCount()
-	local baseDamMin = caster:getMinDamage(false) * count
-	local baseDamMax = caster:getMaxDamage(false) * count
-	local attack = caster:getAttack(false)
 	local totalDamage, totalKilled = 0, 0
 	-- Use effective luck after caps and unit exclusions.
 	local luck = caster:getLuck()
@@ -230,26 +218,22 @@ function Script:apply(mechanics, server, target)
 	-- Negative luck uses twice as many rolls.
 	local luckDice = isUnluck and -luck * 2 or luck
 
-    --- Fix potentially swapped damage due to mods
-	if baseDamMin > baseDamMax then
-		print("minimum damage is bigger than maximum damage!")
-		baseDamMin, baseDamMax = baseDamMax, baseDamMin
-	end
-
-	-- TODO: Replace this approximation when the engine exposes creature attack damage calculation.
 	for _, dest in ipairs(target) do
 		local unit = dest.unit
 		if unit then
-			--- note: not quite correct mechanics-wise, but fine for temporary
-			local factor = getDamageFactor(attack, unit)
-			local scaledMin = math.floor(baseDamMin * factor)
-			local scaledMax = math.floor(baseDamMax * factor)
-			local damage = server:rngInt(scaledMin, scaledMax)
+			local damageEstimation = battle:estimateAttack(caster, unit, nil, false, false)
+			local damage = damageEstimation.attack.damage.min
+			local damageMax = damageEstimation.attack.damage.max
+
+			if damage ~= damageMax then
+				damage = server:rngInt(damage, damageMax)
+			end
 
 			if rollForLuck(server, luckDice) then
 				damage = isUnluck and math.floor(damage * 0.5) or math.floor(damage * 2)
 			end
-			damage = applyDamageCap(damage, unit)
+
+			damage = reapplyDamageCap(damage, unit)
 
 			local dealt, killed = server:damageUnit(battle, unit, damage)
 			totalDamage = totalDamage + dealt
