@@ -1433,5 +1433,9 @@
 	"spell.hota.factory.hotaRepair.heal.messageResurrectSingular": "%d %s восстановлен!",
 	"spell.hota.factory.hotaRepair.heal.messageSingular": "%s чинит %d ед. здоровья отряда %s.",
 	"terrain.hota.highlandsterrain.highlands.grailRumor": "высоко в горах",
-	"terrain.hota.wastelandterrain.wasteland.grailRumor": "в иссохших землях"
+	"terrain.hota.wastelandterrain.wasteland.grailRumor": "в иссохших землях",
+	"mapObject.hota.airship.boat.airship.buildButtonTooltip": "Построить дирижабль",
+	"mapObject.hota.airship.boat.airship.cancelButtonTooltip": "Не строить дирижабль",
+	"mapObject.hota.airship.boat.airship.dialogTitle": "Построить новый дирижабль",
+	"mapObject.hota.airship.boat.airship.name": "Дирижабль"
 }

@@ -1500,5 +1500,9 @@
 	"mod.gamebalance.artifacts.bannedcotuk.name": "Verbiete Umhang des Untoten-Königs",
 	"mod.gamebalance.artifacts.bannedcotuk.description": "Verbietet den Zusammenbau von Umhang des Untoten-Königs.",
 	"mod.supplementary.gamebalancecompatibility.name": "Community Erweiterung und gamebalance.heroes Kompatibilität",
-	"mod.supplementary.gamebalancecompatibility.description": "Passt die Änderungen und Ergänzungen dieser Mod an die Submod Spielbalance Helden an."
+	"mod.supplementary.gamebalancecompatibility.description": "Passt die Änderungen und Ergänzungen dieser Mod an die Submod Spielbalance Helden an.",
+	"mapObject.hota.airship.boat.airship.name": "Luftschiff",
+	"mapObject.hota.airship.boat.airship.dialogTitle": "Neues Luftschiff bauen",
+	"mapObject.hota.airship.boat.airship.cancelButtonTooltip": "Luftschiff nicht bauen",
+	"mapObject.hota.airship.boat.airship.buildButtonTooltip": "Luftschiff bauen"
 }
