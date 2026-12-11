@@ -80,6 +80,17 @@ function Script:calculate(battle, info)
 	}
 end
 
+-- A stack's reported health may temporarily exceed its nominal maximum
+-- after Poison/Aging or a health bonus change. Never take sqrt of a negative value.
+function Script:getRevengeFactor(info)
+	if not self:hasBonusOfType(info.attackerBonuses, "REVENGE") then return 0 end
+	local attacker = info.attacker
+	local creatureHealth = attacker:getMaxHealth()
+	if creatureHealth <= 0 then return 0 end
+	local radicand = (attacker:getBaseAmount() + 1) * creatureHealth / (attacker:getAvailableHealth() + creatureHealth) - 1
+	return math.sqrt(math.max(0, radicand))
+end
+
 Script:declareBonus("IN_FRENZY")
 
 return Script
