@@ -41,16 +41,14 @@
 						"bonus" : {
 							"invincible" : {
 								"type" : "INVINCIBLE",
-								"duration" : [
-									"STACK_GETS_TURN"
-								]
+								"duration" : "N_TURNS",
+								"turns": 1
 							},
 							"immunityToHarmfulEffects" : {
 								"type" : "NEGATIVE_EFFECTS_IMMUNITY",
 								"subtype" : "any",
-								"duration" : [
-									"STACK_GETS_TURN"
-								]
+								"duration": "N_TURNS",
+        						"turns": 1
 							}
 						}
 					}
