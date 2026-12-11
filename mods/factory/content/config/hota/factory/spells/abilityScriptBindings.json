@@ -96,5 +96,16 @@
 			},
 			"additionalProperties" : false
 		}
+	},
+	"devourCorpsesCombat" : {
+		"implements" : "battleEvent",
+		"script" : "combat/devourCorpses.lua",
+		"patches" : [],
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"priority" : 0,
+		"description" : "{Devour Corpses}\nDevours all corpses on its head hex after moving. Each corpse grants one additional melee strike. Unused strikes are retained until the end of combat."
 	}
 }
