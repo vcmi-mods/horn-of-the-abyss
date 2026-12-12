@@ -141,7 +141,7 @@
 						{
 							"propagator" : "PLAYER",
 							"type" : "MARKETPLACE_ACCESS",
-							"val" : 2
+							"val" : 1
 						}
 					]
 				},
