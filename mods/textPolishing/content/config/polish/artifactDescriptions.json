@@ -11,7 +11,7 @@
     "artifact.core.bucklerOfTheGnollKing.description": "{Puklerz Króla Gnolli}\n\nTen artefakt, trzymany w lewej ręce, zwiększa skuteczność obrony bohatera o 4.",
     "artifact.core.centaurAxe.description": "{Topór Centaura}\n\nTa praworęczna broń zwiększa siłę ataku bohatera o 2.",
     "artifact.core.centaurAxe.name": "Topór Centaura",
-    "artifact.core.cloakOfTheUndeadKing.description": "{Płaszcz Nieumarłego Króla}\n\nJeśli bohater nie posiada zdolności 'Nekromancja', Płaszcz Nieumarłego Króla wskrzesi na koniec bitwy 30% martwych jednostek jako szkielety. Jeżeli jednak bohater zna 'Nekromancję', wliczając efekty artefaktów składowych płaszcz zwiększy tę zdolność o 30%. Ponadto, na poziomie podstawowym wskrzeszone zostaną zombie, na zaawansowanym upiory, a na eksperckim lisze.",
+    "artifact.core.cloakOfTheUndeadKing.description": "{Płaszcz Nieumarłego Króla}\n\nJeśli bohater nie posiada zdolności 'Nekromancja', Płaszcz Nieumarłego Króla wskrzesi na koniec bitwy 30% martwych jednostek jako szkielety. Jeżeli jednak bohater zna 'Nekromancję', wliczając efekty artefaktów składowych płaszcz zwiększy tę zdolność o 30%. Ponadto, na poziomie podstawowym wskrzeszone zostaną ożywieńce, na zaawansowanym upiory, a na eksperckim lisze.",
     "artifact.core.cornucopia.description": "{Róg Obfitości}\n\nWliczając efekty artefaktów składowych, Róg Obfitości co dzień wytwarza 5 jednostek cennych surowców.",
     "artifact.core.cornucopia.event": "Odnajdujesz Róg Obfitości. Zdmuchujesz z niego kurz i chowasz do sakwy.",
     "artifact.core.diplomatsRing.description": "{Pierścień Dyplomaty}\n\nTen artefakt, kiedy jest noszony, zmniejsza koszty poddania się o 10%.",

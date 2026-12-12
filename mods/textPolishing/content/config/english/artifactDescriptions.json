@@ -11,7 +11,7 @@
 	"artifact.core.bucklerOfTheGnollKing.description" : "{Buckler of the Gnoll King}\n\nThis left-handed item increases your Defense skill by +4.",
 	"artifact.core.centaurAxe.description" : "{Centaur's Axe}\n\nThis right-handed weapon increases your Attack skill by +2.",
 	"artifact.core.centaurAxe.name" : "Centaur's Axe",
-	"artifact.core.cloakOfTheUndeadKing.description" : "{Cloak of the Undead King}\n\nIf hero does not have the Necromancy skill the Cloak of the Undead King will raise 30% of the battlefield dead enemies as Skeletons. If hero already has the Necromancy skill then, counting component effects, this cloak  increases the Necromancy skill by 30% and allows to raise stronger undead units. The level of skill determines what type is resurrected.\nBasic: Zombies\nAdvanced: Wights\nExpert: Liches",
+	"artifact.core.cloakOfTheUndeadKing.description" : "{Cloak of the Undead King}\n\nIf hero does not have the Necromancy skill the Cloak of the Undead King will raise 30% of the battlefield dead enemies as Skeletons. If hero already has the Necromancy skill then, counting component effects, this cloak  increases the Necromancy skill by 30% and allows to raise stronger undead units. The level of skill determines what type is resurrected.\nBasic: Walking Dead\nAdvanced: Wights\nExpert: Liches",
 	"artifact.core.cornucopia.description" : "{Cornucopia}\n\nCounting component effects this item generates +5 Mercury, Sulfur, Crystals, and Gems, each day.",
 	"artifact.core.cornucopia.event" : "You trip over the Cornucopia, dust it off, and stick it in your pack.",
 	"artifact.core.diplomatsRing.description" : "{Diplomat's Ring}\n\nWorn on the finger, the Diplomat's Ring reduces the cost of surrendering by 10%.",
