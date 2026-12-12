@@ -10769,5 +10769,21 @@
 	"map.[hota] the mysterious island.quest.190.12.1.completed": "啊，这正是我需要的！这是承诺给你的奖励。\n\n你仍然想要交易龙王神力，对吗？\n\n如果你还有另一个，可以再来。",
 	"map.[hota] the mysterious island.quest.190.12.1.firstVisit": "你有多余的{龙王神力}，还是说你根本不用它？\n\n没用的话……我可以把它转化为{经验}！",
 	"map.[hota] the mysterious island.quest.190.12.1.nextVisit": "你有多余的{龙王神力}，还是说你根本不用它？\n\n没用的话……我可以把它转化为{经验}！",
-	"map.[hota] the mysterious island.guards.231.11.0.message": "给已经玩过旧版本（或看过直播/录像）的玩家，作者留言：\n你不会真的以为能在同一个地方再次找到{神器}吧？{;-P}\n\n好吧，既然我这么慷慨，那就给个小提示：\n五座岛屿几乎一模一样，但并非完全相同……\n当然，你得先费点功夫去拜访{方尖塔}，才能注意到那些细微差异。\n\n否则……嗯……那就准备好把另外四座岛也挖个遍吧！"
+	"map.[hota] the mysterious island.guards.231.11.0.message": "给已经玩过旧版本（或看过直播/录像）的玩家，作者留言：\n你不会真的以为能在同一个地方再次找到{神器}吧？{;-P}\n\n好吧，既然我这么慷慨，那就给个小提示：\n五座岛屿几乎一模一样，但并非完全相同……\n当然，你得先费点功夫去拜访{方尖塔}，才能注意到那些细微差异。\n\n否则……嗯……那就准备好把另外四座岛也挖个遍吧！",
+	"map.[hota] a gambling place.quest.130.22.1.1.completed": "你终于消灭了海猴子！你要接受酬劳吗？",
+	"map.[hota] a gambling place.quest.130.22.1.1.firstVisit": "海猴子跑上岸了！！快去找人干掉他！",
+	"map.[hota] a gambling place.quest.130.22.1.1.nextVisit": "海猴子的确很厉害，但你可不能灰心。",
+	"map.[hota] a gambling place.quest.16.15.1.4.nextVisit": "你的技能不足以压制这些邪恶物品。",
+	"map.[hota] the mysterious island (allied).quest.129.221.1.1.completed": "终于，你击败了{带翅膀的生物}，更重要的是你找到了通往岛屿主人的道路！\n\n你准备好接受一大群{盗贼}了吗？\n\n你的军队需要一个空位。",
+	"map.[hota] the mysterious island (allied).quest.129.221.1.1.firstVisit": "离这不远，有一条通往这座岛屿主人的通道...\n\n但要进入，你必须击败{喷火的带翅膀生物}。\n\n杀死它们然后回来找我。",
+	"map.[hota] the mysterious island (allied).quest.129.221.1.1.nextVisit": "离这不远，有一条通往这座岛屿主人的通道...\n\n但要进入，你必须击败{喷火的带翅膀生物}。\n\n杀死它们然后回来找我。",
+	"map.[hota] the mysterious island.quest.129.221.1.1.completed": "终于，你击败了{带翅膀的生物}，更重要的是你找到了通往岛屿主人的道路！\n\n你准备好接受一大群{盗贼}了吗？\n\n你的军队需要一个空位。",
+	"map.[hota] the mysterious island.quest.129.221.1.1.firstVisit": "离这不远，有一条通往这座岛屿主人的通道...\n\n但要进入，你必须击败{喷火的带翅膀生物}。\n\n杀死它们然后回来找我。",
+	"map.[hota] the mysterious island.quest.129.221.1.1.nextVisit": "离这不远，有一条通往这座岛屿主人的通道...\n\n但要进入，你必须击败{喷火的带翅膀生物}。\n\n杀死它们然后回来找我。",
+	"map.[hota] valiant beast hunting (allied).quest.165.4.0.4.completed": "终于！给，把38个木材给我，然后把……这些人带走",
+	"map.[hota] valiant beast hunting (allied).quest.165.4.0.4.firstVisit": "我真的讨厌用活人换东西，但是，我就是需要木材。给我38个木材，我就给你75个农民。一次又一次……天啊，我真是个可怕的人。",
+	"map.[hota] valiant beast hunting (allied).quest.165.4.0.4.nextVisit": "哎呀，这完全不够啊。我需要38个木材。 \n",
+	"map.[hota] valiant beast hunting.quest.165.4.0.4.completed": "终于！来，把38个木材给我，然后带走这些……人吧。",
+	"map.[hota] valiant beast hunting.quest.165.4.0.4.firstVisit": "我真的很讨厌用人来换物品，但我实在太需要木材了。给我38个木材，我就给你75个农民。一次又一次……天哪，我真是个糟糕透顶的人。",
+	"map.[hota] valiant beast hunting.quest.165.4.0.4.nextVisit": "天哪，这还不够。我需要38个木材。 \n"
 }
