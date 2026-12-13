@@ -1,7 +1,17 @@
 {
-	"core:clone" : {
-		"patches" : {
-			"append" : "patches/specialtyClone"
-		}
-	}
+  "core:clone": {
+    "patches": {
+      "append": "patches/specialtyClone"
+    }
+  },
+  "specialtyCloneLifecycle": {
+    "implements": "battleEvent",
+    "script": "combat/specialtyCloneLifecycle",
+    "priority": 100,
+    "schema": {
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": ""
+  }
 }
