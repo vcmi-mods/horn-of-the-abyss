@@ -75,13 +75,13 @@
 								"class" : "TREASURE"
 							},
 							{
-								"class" : "MINOR"
+								"class" : "TREASURE"
 							},
 							{
 								"class" : "MINOR"
 							},
 							{
-								"class" : "MAJOR"
+								"class" : "RELIC"
 							}
 						]
 					},
@@ -124,7 +124,7 @@
 								"class" : "MAJOR"
 							},
 							{
-								"class" : "MAJOR"
+								"class" : "RELIC"
 							}
 						]
 					},
