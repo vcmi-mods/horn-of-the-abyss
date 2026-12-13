@@ -2,6 +2,15 @@
 	// Naga Bank gives gems instead of sulfur as a reward
 	"core:creatureBank" : {
 		"types" : {
+			"impCache" : {
+				"rewards" : {
+					"modify@1" : {
+						"resources" : {
+							"mercury" : 2
+						}
+					}
+				}
+			},
 			"nagaBank" : {
 				"rewards" : [
 					{
