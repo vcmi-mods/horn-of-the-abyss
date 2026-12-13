@@ -172,7 +172,15 @@
 				"monsters" : "normal",
 				"matchTerrainToTown" : false,
 				"minesLikeZone" : 9,
-				"treasureLikeZone" : 1
+				"treasureLikeZone" : 1,
+				"customObjects" : {
+					"requiredObjects" : {
+						"hota.airship:airshipYard" : {
+							"count" : 1,
+							"guard" : 12000
+						}
+					}
+				}
 			},
 			"12" : {
 				"type" : "treasure",
@@ -180,7 +188,8 @@
 				"monsters" : "normal",
 				"matchTerrainToTown" : false,
 				"minesLikeZone" : 10,
-				"treasureLikeZone" : 1
+				"treasureLikeZone" : 1,
+				"customObjectsLikeZone" : 11
 			},
 			"13" : {
 				"type" : "treasure",
@@ -424,7 +433,8 @@
 				"monsters" : "normal",
 				"matchTerrainToTown" : false,
 				"minesLikeZone" : 9,
-				"treasureLikeZone" : 1
+				"treasureLikeZone" : 1,
+				"customObjectsLikeZone" : 11
 			},
 			"38" : {
 				"type" : "treasure",
@@ -432,7 +442,8 @@
 				"monsters" : "normal",
 				"matchTerrainToTown" : false,
 				"minesLikeZone" : 10,
-				"treasureLikeZone" : 1
+				"treasureLikeZone" : 1,
+				"customObjectsLikeZone" : 11
 			},
 			"39" : {
 				"type" : "treasure",
