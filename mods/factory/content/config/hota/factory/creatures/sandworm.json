@@ -64,6 +64,12 @@
 					{
 						"type" : "TERRAIN_LIMITER",
 						"terrain" : "water"
+					},
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "MAGIC_SCHOOL_SKILL",
+						"bonusSourceType" : "TERRAIN_OVERLAY",
+						"bonusSourceID" : "core:magic_clouds"
 					}
 				]
 			},
