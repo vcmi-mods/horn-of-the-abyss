@@ -1050,7 +1050,7 @@
 	"mapObject.hota.mapobjects.jetsam.jetsam.rewards.2" : "{Jetsam}\n\nYou inspect the jettisoned cargo. Some ore and gold go into your coffers.",
 	"mapObject.hota.mapobjects.jetsam.jetsam.rewards.3" : "{Jetsam}\n\nYou inspect the jettisoned cargo. Considerable amounts of ore and gold are found within.",
 	"mapObject.hota.mapobjects.miniHillFort.miniHillFort.description" : "(Upgrade level 1-5 creatures for double the price)\n",
-	"mapObject.hota.mapobjects.miniHillFort.miniHillFort.unavailableUpgradeMessage" : "This building cannot upgrade creatures of level 5 and higher.",
+	"mapObject.hota.mapobjects.miniHillFort.miniHillFort.unavailableUpgradeMessage" : "This building cannot upgrade creatures of level 6 and higher.",
 	"mapObject.hota.mapobjects.observatory.observatory.description" : "(+2 scouting radius until the end of the week)\n",
 	"mapObject.hota.mapobjects.observatory.observatory.onVisited" : "{Observatory}\n\nThe astronomer is absent from his tower. A note posted on the door reads: \"Will be back in a week.\"",
 	"mapObject.hota.mapobjects.observatory.observatory.rewards.0" : "{Observatory}\n\nAn astronomer offers you to take his apprentice for a shipboy. You might find his lookout skill useful, while the youth could do with a break from studies. However, the astronomer will need him back in a week for the next round of planned observations.",
