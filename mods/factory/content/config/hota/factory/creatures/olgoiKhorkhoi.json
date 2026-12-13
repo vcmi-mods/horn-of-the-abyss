@@ -64,14 +64,9 @@
 					}
 				]
 			},
-			"castsymMeditation" : {
-				"type" : "SPELLCASTER",
-				"subtype" : "summonLarva",
-				"val" : 1
-			},
-			"castsCount" : {
-				"type" : "CASTS",
-				"val" : 50
+			"devoursCorpses" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "devourCorpsesCombat"
 			},
 			"blindImmunity" : {
 				"type" : "SPELL_IMMUNITY",
