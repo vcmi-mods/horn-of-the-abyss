@@ -35,24 +35,9 @@
 				"cost" : 0,
 				"battleEffects" : {
 					"crimsonMeditation" : {
-						"type" : "attachSelfCastAbility",
+						"type" : "hotaMeditation",
 						"battleLogSingular" : "%s becomes invulnerable!",
-						"battleLogPlural" : "%s become invulnerable!",
-						"bonus" : {
-							"invincible" : {
-								"type" : "INVINCIBLE",
-								"duration" : [
-									"STACK_GETS_TURN"
-								]
-							},
-							"immunityToHarmfulEffects" : {
-								"type" : "NEGATIVE_EFFECTS_IMMUNITY",
-								"subtype" : "any",
-								"duration" : [
-									"STACK_GETS_TURN"
-								]
-							}
-						}
+						"battleLogPlural" : "%s become invulnerable!"
 					}
 				}
 			},
