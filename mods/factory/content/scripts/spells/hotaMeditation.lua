@@ -38,23 +38,17 @@ function Script:apply(mechanics, server, target)
 	local battle   = mechanics:getBattle()
 	local describe = server:describeChanges()
 	local unit = mechanics:getUnitCaster()
+	local isCouatlCast = mechanics:getEffectLevel() == 0
 
 	if describe then
 		self:describeEffect(server, battle, unit)
 	end
 
-	if mechanics:getEffectLevel() == 0 then
+	if isCouatlCast then
 		local copy = unit:copy()
 		copy:setHadMorale(true)
 		server:changeUnit(battle, copy)
-		server:addUnitBonus(battle, unit, getDescriptor("INVINCIBLE", nil, "STACK_GETS_TURN"), false)
-		server:addUnitBonus(battle, unit, getDescriptor("NEGATIVE_EFFECTS_IMMUNITY", "any", "STACK_GETS_TURN"), false)
 	else
-		local copy = unit:copy()
-
-		server:changeUnit(battle, copy)
-		server:addUnitBonus(battle, unit, getDescriptor("INVINCIBLE", nil, "N_TURNS"), false)
-		server:addUnitBonus(battle, unit, getDescriptor("NEGATIVE_EFFECTS_IMMUNITY", "any", "N_TURNS"), false)
 		server:addUnitBonus(battle, unit, {
 			type = "BATTLE_EVENT_TRIGGER",
 			subtype = "fixMeditationDuration",
@@ -63,6 +57,10 @@ function Script:apply(mechanics, server, target)
 			sourceType = "OTHER"
 		}, false)
 	end
+
+	local duration = isCouatlCast and "STACK_GETS_TURN" or "N_TURNS"
+	server:addUnitBonus(battle, unit, getDescriptor("INVINCIBLE", nil, duration), false)
+	server:addUnitBonus(battle, unit, getDescriptor("NEGATIVE_EFFECTS_IMMUNITY", "any", duration), false)
 end
 
 function Script:describeEffect(server, battle, unit)
