@@ -1334,5 +1334,9 @@
 	"building.hota.cove.cove.mageGuild2.name": "",
 	"hero.hota.factory.10murdoch.biography": "",
 	"hero.hota.cove.18astra.specialty.description": "",
-	"hero.hota.cove.06leena.biography": ""
+	"hero.hota.cove.06leena.biography": "",
+	"mapObject.hota.airship.boat.airship.buildButtonTooltip": "Bygg luftskepp",
+	"mapObject.hota.airship.boat.airship.cancelButtonTooltip": "Bygg inte luftskepp",
+	"mapObject.hota.airship.boat.airship.dialogTitle": "Bygg ett nytt luftskepp",
+	"mapObject.hota.airship.boat.airship.name": "Luftskepp"
 }
