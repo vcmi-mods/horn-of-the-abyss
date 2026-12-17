@@ -110,7 +110,7 @@
 					"campaignBonus" : "hota/cove/town/icons/campaignBonuses/BoCVDOCK",
 					"x" : 436,
 					"y" : 164,
-					"z" : 1
+					"z" : 3
 				},
 				"ship" : {
 					"animation" : "hota/cove/town/buildings/TBCVBOAT",
@@ -119,7 +119,7 @@
 					"hidden" : true,
 					"x" : 436,
 					"y" : 164,
-					"z" : 1
+					"z" : 3
 				},
 
 				"special3" : {
@@ -254,7 +254,7 @@
 					"campaignBonus" : "hota/cove/town/icons/campaignBonuses/BoCvPIR1",
 					"x" : 588,
 					"y" : 191,
-					"z" : 3
+					"z" : 4
 				},
 				"dwellingLvl4" : {
 					"animation" : "hota/cove/town/buildings/TBCVASS1",
@@ -288,7 +288,7 @@
 					"campaignBonus" : "hota/cove/town/icons/campaignBonuses/BoCvwhr1",
 					"x" : 303,
 					"y" : 248,
-					"z" : 3
+					"z" : 4
 				},
 
 				"dwellingUpLvl1" : {
@@ -315,7 +315,7 @@
 					"campaignBonus" : "hota/cove/town/icons/campaignBonuses/BoCvPIR2",
 					"x" : 588,
 					"y" : 64,
-					"z" : 3
+					"z" : 4
 				},
 				"dwellingUpLvl4" : {
 					"animation" : "hota/cove/town/buildings/TBCVASS2",
@@ -349,7 +349,7 @@
 					"campaignBonus" : "hota/cove/town/icons/campaignBonuses/BoCvwhr2",
 					"x" : 291,
 					"y" : 236,
-					"z" : 3
+					"z" : 4
 				},
 
 				"dwellingUp2Lvl3" : {
@@ -359,7 +359,7 @@
 					"campaignBonus" : "hota/cove/town/icons/campaignBonuses/BoCvPGR3",
 					"x" : 588,
 					"y" : 64,
-					"z" : 3
+					"z" : 4
 				}
 			}
 		}
