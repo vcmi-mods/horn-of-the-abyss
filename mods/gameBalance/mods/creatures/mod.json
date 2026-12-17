@@ -15,6 +15,13 @@
 		"config/hotaGameBalance/creaturesCove.json",
 		"config/hotaGameBalance/creaturesFactory.json"
 	],
+	"scripts" : {
+		"core:catapultAction" : {
+			"patches" : {
+				"append" : "battleAction/patches/catapultRequiresShots"
+			}
+		}
+	},
 	"spells" : [
 		"config/hotaGameBalance/creatureAbilities.json"
 	],
