@@ -960,7 +960,7 @@
 	"mapObject.hota.mapobjects.jetsam.jetsam.rewards.2": "{Treibgut}\n\nIhr untersucht die abgeworfene Fracht. Einiges Erz und Gold wandern in Eure Schatzkammer.",
 	"mapObject.hota.mapobjects.jetsam.jetsam.rewards.3": "{Treibgut}\n\nIhr untersucht die abgeworfene Fracht. Ein erklecklicher Haufen Erz und Gold wandert in Eure Schatzkammer.",
 	"mapObject.hota.mapobjects.miniHillFort.miniHillFort.description": "(Verbessert Kreaturen der Stufen 1-5 zum verdoppelten Preis)\n",
-	"mapObject.hota.mapobjects.miniHillFort.miniHillFort.unavailableUpgradeMessage": "Dieses Gebäude kann Kreaturen der Stufe 5 und höher nicht verbessern.",
+	"mapObject.hota.mapobjects.miniHillFort.miniHillFort.unavailableUpgradeMessage": "Dieses Gebäude kann Kreaturen der Stufe 6 und höher nicht verbessern.",
 	"mapObject.hota.mapobjects.observatory.observatory.description": "(+2 Spähradius bis zum Ende der Woche)\n",
 	"mapObject.hota.mapobjects.observatory.observatory.onVisited": "{Sternwarte}\n\nDer Astronom ist nicht in seinem Turm. Ein Zettel hängt an der Tür: \"Bin in einer Woche zurück\".",
 	"mapObject.hota.mapobjects.observatory.observatory.rewards.0": "{Sternwarte}\n\nEin Astronom bietet Euch an, seinen Lehrling als Schiffsjunge auszuleihen. Als Ausguck ist er flink und aufmerksam, und eine Abwechselung vom trockenen Studium wird dem Jungen sicher gefallen. Doch in einer Woche braucht ihn der Astronom für seine eigenen Experimente zurück.",
