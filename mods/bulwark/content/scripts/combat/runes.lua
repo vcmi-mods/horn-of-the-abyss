@@ -202,9 +202,8 @@ function Script:onDefend(server, battle, unit, other)
 	self:record(server, battle, unit, GAIN_DEFEND)
 end
 
---- Records damage from hero spells only.
+--- Records damage from deliberate hero and creature spell casts.
 function Script:onSpellHit(server, battle, unit, other, payload)
-	if other then return end
 
 	local entry = self:ownEntry(unit, payload)
 
