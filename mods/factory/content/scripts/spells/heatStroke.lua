@@ -26,18 +26,18 @@ local PATTERNS = {
 local atan2 = math.atan2 or math.atan
 
 --- Returns one of eight directions from caster to aim point.
-local function getHexDirection(from, to)
-	local dx = to:getX() - from:getX()
-	local dy = to:getY() - from:getY()
-
-	-- Even rows are shifted right.
-	if from:getY() % 2 == 0 then
-		dx = dx - 0.5
+local function getHexDirection(caster, to)
+	-- Aim from the midpoint of the two occupied hexes, not the head.
+	local hexes = caster:getHexes()
+	local centerX = 0
+	local centerY = 0
+	for i = 1, hexes:size() do
+		local hex = hexes:at(i)
+		centerX = centerX + hex:getX() + (hex:getY() % 2 == 0 and 0.5 or 0)
+		centerY = centerY + hex:getY()
 	end
-
-	if to:getY() % 2 == 0 then
-		dx = dx + 0.5
-	end
+	local dx = to:getX() + (to:getY() % 2 == 0 and 0.5 or 0) - centerX / hexes:size()
+	local dy = to:getY() - centerY / hexes:size()
 
 	local angle = math.deg(atan2(dy, dx))
 	if angle < 0 then
@@ -69,7 +69,7 @@ local function getAffectedHexes(mechanics, spellTarget)
 	if #spellTarget == 0 then return {} end
 
 	local caster = mechanics:getUnitCaster()
-	local direction = getHexDirection(caster:getPosition(), spellTarget[1].hex)
+	local direction = getHexDirection(caster, spellTarget[1].hex)
 	local anchor = getAnchor(caster, direction)
 	local pattern = {}
 
@@ -161,6 +161,10 @@ end
 function Script:applicableTarget(mechanics, problem, target)
 	local pattern = getAffectedHexes(mechanics, target)
 	local targetHex = target[1].hex
+	if not mechanics:getUnitCaster():getSurroundingHexes():contains(targetHex) then
+		problem:addStandard(mechanics, ENUM.SpellCastProblem.wrongSpellTarget)
+		return false
+	end
 
 	for _, hex in ipairs(pattern) do
 		if targetHex == hex then
