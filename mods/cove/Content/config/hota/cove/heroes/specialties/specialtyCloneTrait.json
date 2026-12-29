@@ -1,5 +1,11 @@
 {
-	"SPECIALTY_CLONE" : {
-		"hidden" : true
-	}
+  "SPECIALTY_CLONE": {
+    "hidden": true
+  },
+  "EOVACIUS_CLONE_ORIGIN": {
+    "hidden": true
+  },
+  "EOVACIUS_CLONE_GROUP": {
+    "hidden": true
+  }
 }

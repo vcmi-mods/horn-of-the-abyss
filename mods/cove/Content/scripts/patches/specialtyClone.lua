@@ -12,10 +12,38 @@ local function shouldCastSpecialtyClone(mechanics, spellKey)
 	return specialtyCharges > 0
 end
 
+-- Native Clone tracks only one child. Keep the second child in a battle-local group.
+local function managedClones(battle, unit)
+    local origin = unit:unitID() + 1
+    return battle:getUnitsIf(function(u)
+        return u:isAlive() and u:isClone() and u:getBonusesValue({type = "EOVACIUS_CLONE_ORIGIN"}) == origin
+    end)
+end
+
+function Script:isValidTarget(mechanics, unit)
+    if not unit:hasBonuses({type = "EOVACIUS_CLONE_GROUP"}) then
+        return Base.isValidTarget(self, mechanics, unit)
+    end
+    return not unit:isClone() and unit:isValidTarget(false) and #managedClones(mechanics:getBattle(), unit) == 0
+end
+
+local function track(server, battle, unit, kind, value, subtype)
+    local bonus = {type = kind, val = value, duration = ENUM.BonusDuration.oneBattle,
+        sourceType = ENUM.BonusSource.other, sourceID = "specialtyCloneGroup"}
+    if subtype then bonus.subtype = subtype; bonus.hidden = true end
+    server:addUnitBonus(battle, unit, bonus, false)
+end
+
 function Script:apply(mechanics, server, target)
 	local spellKey = mechanics:getSpell():getJsonKey()
 	if not shouldCastSpecialtyClone(mechanics, spellKey) then
-		Base.apply(self, mechanics, server, target)
+		for _, dest in ipairs(target) do
+            if dest.unit then
+                local u = dest.unit
+                server:removeUnitBonuses(mechanics:getBattle(), u, u:getBonuses({type = "EOVACIUS_CLONE_GROUP"}))
+            end
+        end
+        Base.apply(self, mechanics, server, target)
 		return
 	end
 
@@ -65,7 +93,11 @@ function Script:apply(mechanics, server, target)
 			cloneState:setCloned(true)
 			server:changeUnit(battle, cloneState)
 
-			local originalState = unit:copy()
+			track(server, battle, cloneUnit, "EOVACIUS_CLONE_ORIGIN", unit:unitID() + 1)
+            track(server, battle, unit, "EOVACIUS_CLONE_GROUP", 1)
+            track(server, battle, unit, "BATTLE_EVENT_TRIGGER", 1, "specialtyCloneLifecycle")
+
+            local originalState = unit:copy()
 			originalState:setClone(cloneUnit)
 			server:changeUnit(battle, originalState)
 
