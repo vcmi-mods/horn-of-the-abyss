@@ -24,6 +24,7 @@
 		"graphics" : {
 			"iconEffect" : "hota/factory/spells/medi001.png"
 		},
+		"canCastWithoutSkip" : false,
 		"sounds" : {},
 		"targetType" : "NO_TARGET",
 		"levels" : {
@@ -34,24 +35,9 @@
 				"cost" : 0,
 				"battleEffects" : {
 					"couatlMeditation" : {
-						"type" : "attachSelfCastAbility",
+						"type" : "hotaMeditation",
 						"battleLogSingular" : "%s skips a turn to become invulnerable!",
-						"battleLogPlural" : "%s skip a turn to become invulnerable!",
-						"bonus" : {
-							"invincible" : {
-								"type" : "INVINCIBLE",
-								"duration" : [
-									"STACK_GETS_TURN"
-								]
-							},
-							"immunityToHarmfulEffects" : {
-								"type" : "NEGATIVE_EFFECTS_IMMUNITY",
-								"subtype" : "any",
-								"duration" : [
-									"STACK_GETS_TURN"
-								]
-							}
-						}
+						"battleLogPlural" : "%s skip a turn to become invulnerable!"
 					}
 				}
 			},

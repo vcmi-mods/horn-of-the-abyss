@@ -11,6 +11,17 @@
 		"priority" : 100,
 		"description" : ""
 	},
+	"fixMeditationDuration" : {
+		"implements" : "battleEvent",
+		"script" : "combat/fixMeditationDuration.lua",
+		"patches" : [],
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"priority" : 0,
+		"description" : ""
+	},
 	"heatStroke" : {
 		"implements" : "spellEffect",
 		"script" : "spells/heatstroke.lua",
@@ -53,6 +64,27 @@
 					"additionalProperties" : {
 						"$ref" : "bonusInstance.json"
 					}
+				}
+			},
+			"additionalProperties" : false
+		},
+		"stringRegistrations" : [
+			"battleLogSingular",
+			"battleLogPlural"
+		]
+	},
+	"hotaMeditation" : {
+		"implements" : "spellEffect",
+		"script" : "spells/hotaMeditation.lua",
+		"patches" : [],
+		"schema" : {
+			"properties" : {
+				"type" : {},
+				"battleLogSingular" : {
+					"type" : "string"
+				},
+				"battleLogPlural" : {
+					"type" : "string"
 				}
 			},
 			"additionalProperties" : false
