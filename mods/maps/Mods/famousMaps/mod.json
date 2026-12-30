@@ -118,5 +118,10 @@
 		"translations" : [
 			"translation/faroese.json"
 		]
+	},
+	"belarusian" : {
+		"translations" : [
+			"translation/belarusian.json"
+		]
 	}
 }

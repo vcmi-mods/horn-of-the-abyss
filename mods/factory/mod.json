@@ -167,5 +167,10 @@
 	"portuguese" : {
 		"name" : "Fábrica",
 		"description" : "Nova cidade Fábrica com tema steampunk"
+	},
+	"belarusian" : {
+		"translations" : [
+			"translation/belarusian.json"
+		]
 	}
 }
