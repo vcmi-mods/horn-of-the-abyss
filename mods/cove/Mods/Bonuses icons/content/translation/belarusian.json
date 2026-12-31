@@ -1,1 +1,4 @@
-{}
+{
+	"creatures.hota.cove.seadog.bonus.accurateShotFullRange": "{Дакладны стрэл на поўную дыстанцыю}\nМае шанец 3% імгненна забіць адну жывую істоту.",
+	"creatures.hota.cove.seadog.bonus.accurateShotHalfRange": "{Дакладны стрэл на палову дыстанцыі}\nМае шанец 2% імгненна забіць адну жывую істоту."
+}

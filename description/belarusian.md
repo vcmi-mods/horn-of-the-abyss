@@ -1,97 +1,97 @@
-Embark on an epic journey in **Horn of the Abyss**, a fan-made expansion for _Heroes of Might and Magic III_, standing proudly alongside the official expansions of **Armageddon's Blade** and **Shadow of Death**.
+Выпраўляйцеся ў эпічнае падарожжа ў **Horn of the Abyss** — фанацкім дадатку да _Heroes of Might and Magic III_, які годна стаіць побач з афіцыйнымі дадаткамі **Armageddon's Blade** і **Shadow of Death**.
 
-## A True Tribute to Heroes of Might and Magic
+## Сапраўдная даніна павагі Heroes of Might and Magic
 
-_Horn of the Abyss_ enhances the original game with a wealth of new features while preserving its legendary charm. Explore the new **Cove**, **Factory** and **Bulwark** factions, engage in challenging campaigns, and discover sparkling new artifacts and interesting map objects that enhance the game's strategic depth.
+_Horn of the Abyss_ узбагачае арыгінальную гульню мноствам новых магчымасцей, захоўваючы яе легендарны шарм. Даследуйце новыя фракцыі **Прычал**, **Фабрыка** і **Кронверк**, праходзьце захапляльныя кампаніі і адкрывайце для сябе бліскучыя новыя артэфакты ды цікавыя аб’екты на карце, што паглыбляюць стратэгічны бок гульні.
 
-Painstakingly balanced and polished, _Horn of the Abyss_ has been crafted with an unwavering commitment to quality. With carefully refined mechanics and a host of improvements, this expansion is a must-play for both new players and seasoned veterans. This expansion includes the careful balance changes and fixes, removal of graphical imperfections left by the developers, and the addition of a considerable amount of new content. The project is lore-oriented and attempts to keep connected with the original Might and Magic universe, with changes made to honour the vision of the original game while greatly enhancing players' experience.
+Старанна збалансаваны і адшліфаваны, _Horn of the Abyss_ створаны з нязменнай адданасцю якасці. Дзякуючы выверанай механіцы і шматлікім паляпшэнням гэты дадатак абавязкова спадабаецца як новым гульцам, так і дасведчаным ветэранам. Ён уключае дакладныя праўкі балансу і выпраўленні, ліквідацыю графічных недахопаў, пакінутых распрацоўшчыкамі, а таксама вялікую колькасць новага кантэнту. Праект скіраваны на захаванне лору і сувязі з арыгінальным сусветам Might and Magic, з павагай да задумы першапачатковай гульні і значным паляпшэннем гульнявога досведу.
 
-## Cove Town
+## Горад Прычал
 
-Sail the seven seas with the Captains and Navigators of the **Cove** and unleash the might of the depths unto your foes. The Cove is home to fearless Crewmates and their Pirate captains, assisted in their navigation of the seas by powerful Sea Witches. However, this Regnan town has attracted more than just humans: from the water-borne Nymphs and Sea Serpents protected by their Nix friends to the soaring Stormbirds of the skies, the Cove is a place of marine diversity of all sorts. Take out your enemies from afar with giant metal Cannon shots and the deadly accuracy of Sea Dogs aided by the shattering magic of Sorceresses; plunder their loot up close and personal with swift strikes from Haspids and Ayssids; and defend your ill-gotten gains with your dependable Seamen and Nix Warriors.
+Скарайце сем мораў разам з Капітанамі і Навігатарамі **Прычала** і абрыньце моц глыбінь на сваіх ворагаў. Прычал — дом бясстрашных Матросаў і іх Пірацкіх капітанаў, якім у марскіх паходах дапамагаюць магутныя Марскія ведзьмы. Аднак гэты горад Рэгны прыцягнуў не толькі людзей: ад водных Німфаў і Марскіх змеяў пад абаронай іх сяброў-Ніксаў да Буравеснікаў, што лунаюць у нябёсах, Прычал увасабляе ўсю разнастайнасць марскіх сіл. Знішчайце ворагаў здалёк агнём гіганцкіх металічных Гармат і смяротнай трапнасцю Марскіх ваўкоў пры падтрымцы руйнавальнай магіі Чараўніц; здабывайце трафеі ў блізкім баі імклівымі ўдарамі Аспідаў і Асід; і бараніце здабытае з дапамогай надзейных Бывалых матросаў і Ніксаў-воінаў.
 
-## Factory Town
+## Горад Фабрыка
 
-Dive into new-age technology with the Mercenaries and Artificers of the **Factory** and unlock your creatures' full potential with the might of industry. Take to the skies and transcend the need for navigating tricky terrain with the brand new Airship, bringing you closer to victory with great haste. The Factory is home to plucky Halflings and their slow and steady Armadillo friends, protected by local Gunslingers, but not all natural creatures are as nice as they are - beware the burrowing Sandworm and jungle-dwelling Couatl, for they are fearsome in numbers, even if the Couatl needs some provoking to unlock its full potential. The natural evolution of humans resulted in the forming of new and curious technologies, which some have embraced fully: Mechanics were trained to help great engineers construct the explosive Automaton and eventually the colossal laser-shooting Dreadnought, both of which are able to be repaired on the battlefield if need be.
+Акуніцеся ў тэхналогіі новай эпохі разам з Наёмнікамі і Вынаходнікамі **Фабрыкі** і раскрыйце поўны патэнцыял сваіх істот сілай індустрыі. Падыміцеся ў неба і забудзьце пра цяжкасці пераадолення складанага рэльефу дзякуючы найноўшаму Дырыжаблю, які імкліва наблізіць вас да перамогі. Фабрыка — прыстанак адважных Паўрослікаў і іх павольных, але стойкіх сяброў-Браняносцаў пад абаронай мясцовых Стралкоў, аднак не ўсе дзікія істоты такія ж лагодныя — сцеражыцеся падземнага Пясчанага чарвяка і жыхара джунгляў Каатля, бо ў вялікай колькасці яны жахлівыя, нават калі Каатля трэба крыху раззлаваць, каб ён раскрыў усю сваю сілу. Прыроднае развіццё людзей прывяло да стварэння новых дзіўных тэхналогій, якія некаторыя прынялі цалкам: Механікі навучыліся дапамагаць выдатным інжынерам будаваць выбуховых Аўтаматонаў і, нарэшце, каласальнага Дрэдноўта з лазернай зброяй, прычым абодвух можна рамантаваць проста на полі бою.
 
-## Bulwark Town
+## Горад Кронверк
 
-Stand firm against the biting chill of Vori and lead the resilient defenders of the **Bulwark** to glory, where ancient traditions meet the ruthlessness of the eternal frost. As a Chieftain or Elder, you command the frozen reaches, turning the harsh elements into a shield for your people. The Bulwark is a haven for proud Snow Elves and resourceful Kobolds, bolstered by loyal Argali and the crushing charge of colossal Mammoths. Amid ancient standing stones, wise Shamans invoke old spirits to guide your warriors, and from the swirling snows emerge legendary allies: towering Jotunns and elusive Yeti, their spirits tempered by mastering the lore of the runes. While others falter in the whiteout, your forces thrive, wielding the wind and mountain stillness as a weapon. Hold fast behind walls of rime and resolve — the legends of Vori are no longer mere songs, but a freezing tide ready to sweep across the world.
+Стойце непахісна супраць пякучага холаду Воры і вядзіце да славы незламных абаронцаў **Кронверка**, дзе старажытныя традыцыі сустракаюцца з бязлітаснасцю вечнай мерзлаты. Як Правадыр або Старэйшына, вы кіруеце заснежанымі абшарамі, ператвараючы суровую стыхію ў шчыт для свайго народа. Кронверк — прытулак для гордых Снежных эльфаў і вынаходлівых Кобальдаў, узмоцненых вернымі Аргалі і скрышальным націскам велізарных Мамантаў. Сярод старажытных менгіраў мудрыя Шаманы заклікаюць даўніх духаў весці вашых ваяроў, а са снежнай завірухі паўстаюць легендарныя саюзнікі: велічныя Ётуны і няўлоўныя Еці, чый дух загартаваны спасціжэннем рун. Пакуль іншыя губляюцца ў завеі, вашыя войскі квітнеюць, выкарыстоўваючы вецер і горную цішыню як зброю. Трымайцеся за мурамі шэрані і рашучасці — легенды Воры больш не проста песні, а ледзяная хваля, гатовая накрыць увесь свет.
 
-## Heroes
+## Героі
 
-In addition to the regular 16 heroes per town and campaign/map-editor-exclusive heroes from the **Cove** and **Factory** and the 17 heroes from the **Bulwark**, there are a few smaller additions and changes to the roster of familiar heroes:
+Акрамя звычайных 16 герояў на кожны горад, герояў з кампаній і рэдактара карт для **Прычала** і **Фабрыкі**, а таксама 17 герояў **Кронверка**, у склад знаёмых герояў унесена некалькі меншых дапаўненняў і змен:
 
-* **Lord Haart the Knight**
-    * Was originally in _Restoration of Erathia_, but was swapped out for **Sir Mullich the Knight** in _Armageddon's Blade_ and _Shadow of Death_ - he has now returned in _Horn of the Abyss_
-* **Beatrice the Knight**
-    * **Scouting** specialist
-* **Giselle the Ranger**
-    * **Interference** specialist
-* **Ranloo the Death Knight**
-    * **Ballista** specialist
-* **Kinkeria the Witch**
-    * **Learning** specialist
-* **Miscellaneous Changes**
-    * **Lord Haart the Death Knight** has been renamed to **Haart Lich the Death Knight** to avoid confusion
-    * In regular _Horn of the Abyss_, heroes that would be replaced by new heroes would also be disabled - this is not the case in VCMI, where every hero is available unless banned by the map or template
+* **Рыцар Уладар Гаарт**
+    * Першапачаткова быў у _Restoration of Erathia_, але ў _Armageddon's Blade_ і _Shadow of Death_ яго замяніў **рыцар Сэр Мюліх** — цяпер ён вярнуўся ў _Horn of the Abyss_
+* **Рыцар Беатрыс**
+    * Спецыялістка па навыку **Разведка**
+* **Следапыт Жызэль**
+    * Спецыялістка па навыку **Перашкода**
+* **Рыцар смерці Ранлу**
+    * Спецыяліст па **Балісце**
+* **Ведзьма Кінкерыя**
+    * Спецыялістка па навыку **Навучальнасць**
+* **Іншыя змены**
+    * **Рыцар смерці Уладар Гаарт** перайменаваны ў **Рыцара смерці Гаарта-кашчэя**, каб пазбегнуць блытаніны
+    * У звычайным _Horn of the Abyss_ замененыя героі таксама адключаюцца — у VCMI гэтага няма: кожны герой даступны, калі яго не забараняе карта або шаблон
 
-## Secondary Skills
+## Другасныя навыкі
 
-Horn of the Abyss introduces **Interference** as a Secondary Skill to replace **Resistance**, which itself is now banned by default. This skill is a fairer and more balanced way to mitigate magic, as it decreases enemy Spell Power as opposed to being an unbalanced "roll-of-the-dice" skill that had the potential to render magic utterly ineffective.
+Horn of the Abyss уводзіць другасны навык **Перашкода** на замену **Супраціўленню**, якое цяпер забаронена па змаўчанні. Гэты навык — больш справядлівы і збалансаваны спосаб супрацьстаяць магіі, бо ён зніжае Сілу магіі ворага замест незбалансаванага «кідка кубіка», здольнага цалкам абясшкодзіць заклёны.
 
-It also adds **Runes** as an additional Secondary Skill. During combat, this skill improves your creatures' Attack, Defense and Speed the more they participate.
+Таксама дадаецца дадатковы другасны навык **Руны**. Падчас бою гэты навык павышае Атаку, Абарону і Хуткасць вашых істот тым мацней, чым даўжэй яны ўдзельнічаюць у бітве.
 
-## Artifacts
+## Артэфакты
 
-A new set of golden armour infused with the power of the ocean lies in wait to be adorned by only the mightiest of heroes:
+Новы камплект залатых даспехаў, напоўненых моцай акіяна, чакае толькі наймагутнейшых герояў:
 
-* **Trident of Dominion:** _+7 Attack skill_
-* **Shield of Naval Glory:** _+7 Defense skill_
-* **Royal Armor of Nix:** _+6 Spell Power skill_
-* **Crown of the Five Seas:** _+6 Knowledge skill_
+* **Трызубец уладарства:** _+7 да Атакі_
+* **Шчыт марской славы:** _+7 да Абароны_
+* **Каралеўскі панцыр ніксаў:** _+6 да Сілы магіі_
+* **Карона пяці мораў:** _+6 да Ведаў_
 
-Two incredibly powerful artifacts have been added that can completely change the tide of a scenario:
+Дададзены два неверагодна магутныя артэфакты, здольныя цалкам пераламаць ход сцэнарыя:
 
-* **Horn of the Abyss:** _Raises Fangarms from slain stacks of living creatures_
-* **Sleepkeeper:** _Provides immunity to Mind spells_
+* **Рог Бездані:** _Падымае Фангармаў са знішчаных атрадаў жывых істот_
+* **Ахоўнік сну:** _Дае імунітэт да заклёнаў Розуму_
 
-Several combination artifacts have been added that were once planned for the release of _Shadow of Death_ with new names and fully fleshed-out abilities:
+Дададзена некалькі зборных артэфактаў, якія калісьці планаваліся для _Shadow of Death_, з новымі назвамі і цалкам прапрацаванымі ўласцівасцямі:
 
-* **Ironfist of the Ogre:**
-    * _+5 Attack skill, +5 Defense skill, +4 Spell Power skill, +4 Knowledge skill_
-    * _Casts Expert Bloodlust, Counterstrike, Fire Shield, and Haste on all allies for 50 rounds_
-    * _**Weapon**/Shield/Head/Torso slots_
-* **Pendant of Reflection:**
-    * _+50% Magic Resistance_
-    * _**Necklace**/Shoulders/Feet slots_
-* **Golden Goose:**
-    * _+7000 Gold/day_
-    * _**Misc**/Misc/Misc slots_
+* **Жалезны кулак огра:**
+    * _+5 да Атакі, +5 да Абароны, +4 да Сілы магіі, +4 да Ведаў_
+    * _Накладае на ўсіх саюзнікаў экспертныя «Прагу крыві», «Контрудар», «Вогненны шчыт» і «Паскарэнне» на 50 раўндаў_
+    * _Слоты: **Зброя**/Шчыт/Галава/Торс_
+* **Кулон адлюстравання:**
+    * _+50% да супраціўлення магіі_
+    * _Слоты: **Шыя**/Плечы/Ногі_
+* **Залаты гусь:**
+    * _+7000 золата/дзень_
+    * _Слоты: **Рознае**/Рознае/Рознае_
 
-Still hungry for more boons to get an edge over your enemies? Look no further than the assorted wares that _Horn of the Abyss_ has to offer:
+Усё яшчэ прагнеце дадатковых пераваг над ворагамі? Звярніце ўвагу на разнастайныя прадметы, якія прапануе _Horn of the Abyss_:
 
-* **Plate of Dying Light:** _\-25% enemy Spell Power skill_
-* **Seal of Sunset:** _\-10% enemy Spell Power skill_
-* **Charm of Eclipse:** _\-10% enemy Spell Power skill_
-* **Pendant of Downfall:** _\-2 enemy Morale_
-* **Ring of Suppression:** _\-1 enemy Morale_
-* **Hideous Mask:** _\-1 enemy Morale_
-* **Shaman's Puppet:** _\-2 enemy Luck_
-* **Runes of Imminency:** _\-1 enemy Luck_
-* **Demon's Horseshoe:** _\-1 enemy Luck_
-* **Wayfarer's Boots:** _No movement penalty over rough terrain_
-* **Cape of Silence:** _Prevents either player from casting level 1 or 2 spells_
-* **Ring of Oblivion:** _Prevents either player from resurrecting casualties during battle_
+* **Кіраса згасальнага святла:** _\-25% да Сілы магіі ворага_
+* **Пячатка захаду:** _\-10% да Сілы магіі ворага_
+* **Абярэг зацьмення:** _\-10% да Сілы магіі ворага_
+* **Кулон заняпаду:** _\-2 да Маралі ворага_
+* **Пярсцёнак прыгнёту:** _\-1 да Маралі ворага_
+* **Жудасная маска:** _\-1 да Маралі ворага_
+* **Лялька шамана:** _\-2 да ўдачы ворага_
+* **Руны непазбежнасці:** _\-1 да ўдачы ворага_
+* **Падкова дэмана:** _\-1 да ўдачы ворага_
+* **Боты падарожніка:** _Прыбіраюць штраф за перамяшчэнне па перасечанай мясцовасці_
+* **Плашч цішыні:** _Забараняе абодвум гульцам выкарыстоўваць заклёны 1-га і 2-га ўзроўняў_
+* **Пярсцёнак забыцця:** _Забараняе абодвум гульцам уваскрашаць загінулых падчас бою_
 
-## Miscellaneous Changes
+## Іншыя змены
 
-* External dwellings now accumulate creatures weekly as long as they are owned by a player
-* Small yet appropriate changes to overall town building cost balance
-* Small yet appropriate changes to various creatures
-* New **map objects** and **creature hordes**
-* The **Vault of Ashes**, a new **Conflux** dwelling that boosts Firebird/Phoenix Growth
-* **Spell Research** system that guarantees essential spells with enough research
-* New terrains - **Highlands** and **Wasteland**
-* **Conflux's** native terrain is changed to **Highlands**
-* **Halflings** belong to **Factory** instead of being **Neutral**
+* Знешнія жыллі цяпер штотыдзень назапашваюць істот, пакуль належаць гульцу
+* Невялікія, але трапныя змены балансу кошту гарадскіх пабудоў
+* Невялікія, але трапныя змены балансу розных істот
+* Новыя **аб’екты на карце** і **орды істот**
+* **Сховішча попелу** — новае жыллё **Сутокі**, якое павялічвае прырост Вогненных птушак/Феніксаў
+* Сістэма **Даследавання заклёнаў**, якая гарантуе атрыманне патрэбных заклёнаў пры дастатковых укладаннях
+* Новыя тыпы мясцовасці — **Нагор’е** і **Пустэча**
+* Роднай мясцовасцю **Сутокі** стала **Нагор’е**
+* **Паўрослікі** цяпер належаць да **Фабрыкі**, а не да **Нейтральных**

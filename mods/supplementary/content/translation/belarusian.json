@@ -1,1 +1,11 @@
-{}
+{
+    "core.bonus.GATLING_COUNTER.description": "Калі гэта адлюстроўваецца, значыць узнікла памылка з GATLING_COUNTER.",
+    "core.bonus.GATLING_COUNTER.description.0": "{Хуткастрэльнасць}\nАтак цяпер: {1}",
+    "core.bonus.GATLING_COUNTER.description.1": "{Хуткастрэльнасць}\nАтак цяпер: {2}",
+    "core.bonus.GATLING_COUNTER.description.2": "{Хуткастрэльнасць}\nАтак цяпер: {3}",
+    "core.bonus.GATLING_COUNTER.description.3": "{Хуткастрэльнасць}\nАтак цяпер: {4}",
+    "core.bonus.GATLING_COUNTER.description.4": "{Хуткастрэльнасць}\nАтак цяпер: {5}",
+    "hero.hota.factory.08morton.specialty.description": "Павялічвае навыкі Атакі і Абароны любой Балісты на 5% за кожныя 5 узроўняў, а любой Гарматы Гатлінга – на 5% за кожныя 6 узроўняў (з акругленнем у большы бок).",
+    "hero.hota.factory.08morton.specialty.name": "Баявыя машыны",
+    "hero.hota.factory.08morton.specialty.tooltip": "Бонус Артылерыі: Баявыя машыны"
+}

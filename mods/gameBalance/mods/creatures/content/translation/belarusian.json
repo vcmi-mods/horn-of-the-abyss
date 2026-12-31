@@ -1,1 +1,4 @@
-{}
+{
+	"creatures.core.archDevil.bonus.decreaseLuck": "{Зніжае ўдачу ворага}\nАрхід’яблы зніжаюць удачу ворага на 2.",
+	"creatures.core.devil.bonus.decreaseLuck": "{Зніжае ўдачу ворага}\nД’яблы зніжаюць удачу ворага на 1."
+}

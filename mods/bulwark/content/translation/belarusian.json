@@ -1,1 +1,26 @@
-{}
+{
+	"core.bonus.RUNE_LEVEL_CAP.description": "Алтар рун дае істотам 1 пачатковы ўзровень рун.",
+	"core.bonus.RUNE_LEVEL_COUNTER.description": "%s дасягае %d-га ўзроўню рун.",
+	"core.bonus.RUNE_LEVEL_COUNTER.description.0": "Гэтая істота атрымлівае ўзроўні рун падчас бою.",
+	"core.bonus.RUNE_LEVEL_COUNTER.description.1": "Бонус за 1-ы ўзровень рун:\n+2 да атакі",
+	"core.bonus.RUNE_LEVEL_COUNTER.description.2": "Бонусы за 2-і ўзровень рун:\n+2 да атакі\n+2 да абароны",
+	"core.bonus.RUNE_LEVEL_COUNTER.description.3": "Бонусы за 3-і ўзровень рун:\n+2 да атакі\n+2 да абароны\n+1 да хуткасці",
+	"core.bonus.RUNE_LEVEL_COUNTER.description.4": "Бонусы за 4-ы ўзровень рун:\n+4 да атакі\n+2 да абароны\n+1 да хуткасці",
+	"core.bonus.RUNE_LEVEL_COUNTER.description.5": "Бонусы за 5-ы ўзровень рун:\n+4 да атакі\n+4 да абароны\n+1 да хуткасці",
+	"core.bonus.RUNE_LEVEL_COUNTER.description.6": "Бонусы за 6-ы ўзровень рун:\n+4 да атакі\n+4 да абароны\n+2 да хуткасці",
+	"core.bonus.RUNE_LEVEL_COUNTER.description.7": "Бонусы за 7-ы ўзровень рун:\n+6 да атакі\n+4 да абароны\n+2 да хуткасці",
+	"core.bonus.RUNE_LEVEL_COUNTER.description.8": "Бонусы за 8-ы ўзровень рун:\n+6 да атакі\n+6 да абароны\n+2 да хуткасці",
+	"core.bonus.RUNE_LEVEL_COUNTER.description.9": "Бонусы за 9-ы ўзровень рун:\n+6 да атакі\n+6 да абароны\n+3 да хуткасці",
+	"core.bonus.STARTING_RUNE_LEVEL.description": "Алтары рун даюць істотам пачатковы ўзровень рун, роўны %d.",
+	"core.bonus.YETI_RUNE_LEVEL_COUNTER.description": "%s дасягаюць %d-га ўзроўню рун.",
+	"core.bonus.YETI_RUNE_LEVEL_COUNTER.description.0": "Еці-рунатворца атрымлівае ўзроўні рун падчас бою.",
+	"core.bonus.YETI_RUNE_LEVEL_COUNTER.description.1": "Бонус за 1-ы ўзровень рун:\n+2 да атакі",
+	"core.bonus.YETI_RUNE_LEVEL_COUNTER.description.2": "Бонусы за 2-і ўзровень рун:\n+2 да атакі\n+2 да абароны",
+	"core.bonus.YETI_RUNE_LEVEL_COUNTER.description.3": "Бонусы за 3-і ўзровень рун:\n+2 да атакі\n+2 да абароны\n+1 да хуткасці",
+	"core.bonus.YETI_RUNE_LEVEL_COUNTER.description.4": "Бонусы за 4-ы ўзровень рун:\n+4 да атакі\n+2 да абароны\n+1 да хуткасці",
+	"core.bonus.YETI_RUNE_LEVEL_COUNTER.description.5": "Бонусы за 5-ы ўзровень рун:\n+4 да атакі\n+4 да абароны\n+1 да хуткасці",
+	"core.bonus.YETI_RUNE_LEVEL_COUNTER.description.6": "Бонусы за 6-ы ўзровень рун:\n+4 да атакі\n+4 да абароны\n+2 да хуткасці",
+	"core.bonus.YETI_RUNE_LEVEL_COUNTER.description.7": "Бонусы за 7-ы ўзровень рун:\n+6 да атакі\n+4 да абароны\n+2 да хуткасці",
+	"core.bonus.YETI_RUNE_LEVEL_COUNTER.description.8": "Бонусы за 8-ы ўзровень рун:\n+6 да атакі\n+6 да абароны\n+2 да хуткасці",
+	"core.bonus.YETI_RUNE_LEVEL_COUNTER.description.9": "Бонусы за 9-ы ўзровень рун:\n+6 да атакі\n+6 да абароны\n+3 да хуткасці"
+}
