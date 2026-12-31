@@ -15,7 +15,7 @@
 						}
 					}
 				},
-				"onEmptyMessage" : "My maps cost 10000 gold, which you don't seem to have. Please stop wasting my time." // originally 28
+				"onEmptyMessage" : "@core.bonus.HOTA_STRING_LIBRARY.description.2"
 			},
 			"cartographerLand" : {
 				"rewards" : {
@@ -31,7 +31,7 @@
 						}
 					}
 				},
-				"onEmptyMessage" : "My maps cost 10000 gold, which you don't seem to have. Please stop wasting my time." // originally 28
+				"onEmptyMessage" : "@core.bonus.HOTA_STRING_LIBRARY.description.2"
 			},
 			"cartographerSubterranean" : {
 				"rewards" : {
@@ -47,7 +47,7 @@
 						}
 					}
 				},
-				"onEmptyMessage" : "My maps cost 10000 gold, which you don't seem to have. Please stop wasting my time." // originally 28
+				"onEmptyMessage" : "@core.bonus.HOTA_STRING_LIBRARY.description.2"
 			}
 		}
 	}
