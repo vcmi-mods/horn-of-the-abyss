@@ -25,6 +25,7 @@
 						]
 					}
 				],
+				"allowSkillUpgrades" : true,
 				"aiValue" : 1000,
 				"rmg" : {
 					"value" : 8000,

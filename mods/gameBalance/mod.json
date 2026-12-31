@@ -25,7 +25,8 @@
 			"areaShotCanTargetEmptyHex" : true,
 			"oneHexTriggersObstacles" : true,
 			"luckyStrikeAffectsAllTargets" : true,
-			"noSpellHitAndRunRounds" : 1
+			"noSpellHitAndRunRounds" : 1,
+			"surrenderCostIncludesWarMachines" : false
 		}
 	},
 	"chinese" : {

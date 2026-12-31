@@ -8,9 +8,7 @@
 		"value" : 5000,
 		"bonuses" : {
 			"terrain" : {
-				"type" : "ROUGH_TERRAIN_DISCOUNT",
-				"valueType" : "ADDITIVE_VALUE",
-				"val" : 100
+				"type" : "NO_TERRAIN_PENALTY"
 			}
 		},
 		"graphics" : {
