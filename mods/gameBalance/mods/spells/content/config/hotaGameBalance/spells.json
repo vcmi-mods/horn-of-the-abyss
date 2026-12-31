@@ -296,7 +296,7 @@
 			}
 		}
 	},
-	// Disguise effects are kept until during enemy turn
+	// Disguise effects are kept until enemy turn ends
 	"core:disguise" : {
 		"levels" : {
 			"base":{
