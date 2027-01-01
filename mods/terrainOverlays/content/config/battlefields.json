@@ -22,5 +22,34 @@
 		"limitToLayers" : [
 			"core:underground"
 		]
+	},
+	// Allow Magic School skill from terrain overlays to affect creatures
+	"core:rocklands" : {
+		"bonuses": {
+			"modify@1" : {
+				"addInfo" : true
+			}
+		}
+	},
+	"core:lucid_pools" : {
+		"bonuses": {
+			"modify@1" : {
+				"addInfo" : true
+			}
+		}
+	},
+	"core:magic_clouds" : {
+		"bonuses": {
+			"modify@1" : {
+				"addInfo" : true
+			}
+		}
+	},
+	"core:fiery_fields" : {
+		"bonuses": {
+			"modify@1" : {
+				"addInfo" : true
+			}
+		}
 	}
 }
